@@ -14,8 +14,10 @@
 | 팩 | 버전 | 콘텐츠 |
 |---|---|---|
 | [한문결](https://github.com/whitesheep-game-studio/study-pack-releases/releases/tag/hanja-2026.12.27-r1) | 2026.12.27-r1 (pre-release) | 한자 2,436자, 성어 125개 |
+| [문법결](https://github.com/whitesheep-game-studio/study-pack-releases/releases/tag/jgrammar-2026.12.27-r1) | 2026.12.27-r1 (pre-release) | 일본어 단어·문형·예문 |
+| [칸지결](https://github.com/whitesheep-game-studio/study-pack-releases/releases/tag/kanji-2026.12.27-r1) | 2026.12.27-r1 (pre-release) | 일본어 상용한자 |
 
-파일은 내려받을 수 있지만, 앱에서 팩을 내려받아 여는 기능은 아직 없습니다.
+통합 앱은 세 팩을 내려받아 검증한 뒤 여는 기능을 갖췄습니다. 앱은 아직 출시 전입니다.
 
 ## 자료 성격
 
